@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Algo Ledger — searchable offline index of 93 LeetCode problems and 101 solutions across Python, Java, SQL, C++, JavaScript, PHP, and Bash.">
+  <title>Algo Ledger — LeetCode Practice Archive</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <div>
+          <h1 class="brand-title">Algo Ledger</h1>
+          <p class="brand-sub" id="summary-line">LeetCode Practice Archive</p>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <span class="progress-badge" id="reviewed-badge">0 / 93 reviewed</span>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="stats-strip" aria-label="Archive summary">
+    <div class="stats-inner" id="stats-strip"></div>
+  </section>
+
+  <main class="workspace">
+    <aside class="list-pane" aria-label="Problem list">
+      <div class="controls">
+        <label class="sr-only" for="search-input">Search problems</label>
+        <input id="search-input" type="search" placeholder="Search #number, title, or code (/)" autocomplete="off">
+        <div class="control-row">
+          <label class="sr-only" for="lang-select">Filter by language</label>
+          <select id="lang-select"></select>
+          <label class="sr-only" for="sort-select">Sort order</label>
+          <select id="sort-select">
+            <option value="num-asc">Number ↑</option>
+            <option value="num-desc">Number ↓</option>
+            <option value="diff">Difficulty</option>
+          </select>
+        </div>
+        <div class="chips" id="diff-chips" role="tablist" aria-label="Filter by difficulty"></div>
+      </div>
+      <ul id="problem-list" class="problem-list" role="listbox" aria-label="Problems"></ul>
+    </aside>
+
+    <section id="detail-pane" class="detail-pane" aria-live="polite">
+      <div class="empty-msg">Select a problem to inspect its solution code.</div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Personal LeetHub practice archive — original submitted files remain untouched inside each numbered folder (pre-upgrade snapshot tagged <code>original-before-upgrade</code>). All counts are computed directly from the repository files.</p>
+  </footer>
+
+  <script src="problems.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
