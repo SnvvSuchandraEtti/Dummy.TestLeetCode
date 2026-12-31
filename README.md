@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="screenshots/hero-banner.svg" alt="Algo Ledger — LeetCode DSA Index" width="100%" />
+</p>
+
 # Algo Ledger (`Dummy.TestLeetCode`)
 
 A searchable offline explorer for 93 LeetCode practice problems and 101 solutions across 7 languages — built with zero dependencies and keeping every original submitted file untouched.
